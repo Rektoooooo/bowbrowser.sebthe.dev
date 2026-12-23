@@ -74,6 +74,7 @@ const FOOTER: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "Contributing", href: `${REPO}/blob/main/CONTRIBUTING.md` },
       { label: "Report an issue", href: `${REPO}/issues` },
       { label: "Security", href: `${REPO}/blob/main/SECURITY.md` },
+      { label: "@Rektoooooo on X", href: "https://x.com/Rektoooooo" },
     ],
   },
 ];
